@@ -1,0 +1,1 @@
+[1차 프로젝트 팀 회고](https://github.com/thalals/MaruMaru_sparta/wiki/1%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%EC%B8%A0-%ED%8C%80%EB%B3%84%ED%9A%8C%EA%B3%A0---KPT)
